@@ -1,0 +1,13 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#2c3e50">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>CRM Agenti</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icona-192.png"><link rel="apple-touch-icon" href="icona-192.png"><link rel="stylesheet" href="app.css"></head><body>
+<section id="accesso" hidden><img src="icona-192.png" alt="" width="72" height="72"><h1>CRM Agenti</h1><p>Inserisci il codice che ti ha dato l'azienda.</p>
+<form id="modulo"><label for="codice">Codice di accesso</label><input id="codice" type="password" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+<label class="ricorda"><input id="ricorda" type="checkbox"> Ricorda su questo telefono</label><button id="entra" class="pieno">Entra</button><p id="errore" role="alert"></p></form></section>
+<div id="app" hidden><header><div class="alto"><h1 id="titolo"></h1><button id="aggiorna">Aggiorna</button><button id="esci">Esci</button></div><p id="agg"></p>
+<nav><button data-v="scadenze" aria-current="page">Scadenze</button><button data-v="clienti">Clienti</button></nav></header>
+<main><p id="vecchi" class="avviso" hidden></p><section id="scadenze"><div id="filtri"><button data-g="0">Oggi</button><button data-g="7">7 giorni</button><button data-g="30" aria-pressed="true">30 giorni</button><button data-g="9999">Tutte</button></div><div id="l-scadenze"></div></section>
+<section id="clienti" hidden><input id="cerca" type="search" placeholder="Cerca nome o città" aria-label="Cerca cliente"><div id="l-clienti"></div></section></main></div>
+<dialog id="scheda"><div id="dentro"></div><button id="chiudi" class="pieno">Chiudi</button></dialog><script src="app.js"></script></body></html>
